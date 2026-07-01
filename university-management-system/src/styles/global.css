@@ -1,0 +1,98 @@
+@import './tokens.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--void);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background var(--dur-base) var(--ease-out-expo), color var(--dur-base) var(--ease-out-expo);
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--glass-border-strong);
+  border-radius: var(--radius-pill);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--indigo-400); }
+
+:focus-visible {
+  outline: 2px solid var(--indigo-400);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---- Aurora mesh background (signature element) ---- */
+.aurora-mesh {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--grad-mesh-1), var(--grad-mesh-2), var(--grad-mesh-3);
+  background-repeat: no-repeat;
+  animation: auroraDrift 22s ease-in-out infinite alternate;
+  opacity: 0.9;
+}
+
+[data-theme='light'] .aurora-mesh {
+  opacity: 0.5;
+}
+
+@keyframes auroraDrift {
+  0%   { background-position: 0% 0%, 100% 0%, 50% 100%; transform: scale(1); }
+  50%  { background-position: 10% 15%, 85% 20%, 55% 85%; transform: scale(1.08); }
+  100% { background-position: -5% 10%, 95% 35%, 45% 90%; transform: scale(1); }
+}
+
+/* ---- Glass surface utility ---- */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.glass-panel-light {
+  background: var(--glass-bg-light);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+}
+
+/* ---- Mono data styling (signature: all IDs/codes/stats use mono) ---- */
+.data-mono {
+  font-family: var(--font-mono);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Gradient text ---- */
+.gradient-text {
+  background: var(--grad-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---- Page transition wrapper ---- */
+.page-fade {
+  animation: pageFadeIn var(--dur-slow) var(--ease-out-expo);
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

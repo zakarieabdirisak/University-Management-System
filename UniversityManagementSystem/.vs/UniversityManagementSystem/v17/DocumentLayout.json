@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\data\\studentsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:data\\studentsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\data\\enrollmentsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:data\\enrollmentsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\data\\coursesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:data\\coursesdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\data\\departmentsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:data\\departmentsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\data\\teacherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:data\\teacherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\data\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:data\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\enrollments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\enrollments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|c:\\users\\hp\\videos\\university management system\\universitymanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90EE1FA7-03BA-41CB-B8DF-C0B1416A9999}|UniversityManagementSystem.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBAAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:32:07.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAUwMgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:15:46.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAUwGsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:16:05.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnrollmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\EnrollmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EnrollmentsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\EnrollmentsController.cs",
+              "RelativeToolTip": "Controllers\\EnrollmentsController.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAUwNgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:15:10.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwFQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:11:52.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAUwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:11:20.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T01:08:17.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentsData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\StudentsData.cs",
+              "RelativeDocumentMoniker": "Data\\StudentsData.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\StudentsData.cs",
+              "RelativeToolTip": "Data\\StudentsData.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAUwMYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:19:04.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnrollmentsData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\EnrollmentsData.cs",
+              "RelativeDocumentMoniker": "Data\\EnrollmentsData.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\EnrollmentsData.cs",
+              "RelativeToolTip": "Data\\EnrollmentsData.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAUwOkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:20:42.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CoursesData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\CoursesData.cs",
+              "RelativeDocumentMoniker": "Data\\CoursesData.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\CoursesData.cs",
+              "RelativeToolTip": "Data\\CoursesData.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAUwP8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:21:35.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DepartmentsData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\DepartmentsData.cs",
+              "RelativeDocumentMoniker": "Data\\DepartmentsData.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\DepartmentsData.cs",
+              "RelativeToolTip": "Data\\DepartmentsData.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAUwN0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:21:20.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeacherData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\TeacherData.cs",
+              "RelativeDocumentMoniker": "Data\\TeacherData.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\TeacherData.cs",
+              "RelativeToolTip": "Data\\TeacherData.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAUwN8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:19:20.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\UserData.cs",
+              "RelativeDocumentMoniker": "Data\\UserData.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Data\\UserData.cs",
+              "RelativeToolTip": "Data\\UserData.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAcwPwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:23:37.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Departments.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Departments.cs",
+              "RelativeDocumentMoniker": "Model\\Departments.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Departments.cs",
+              "RelativeToolTip": "Model\\Departments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:18:09.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Course.cs",
+              "RelativeDocumentMoniker": "Model\\Course.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Course.cs",
+              "RelativeToolTip": "Model\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:18:33.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Enrollments.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Enrollments.cs",
+              "RelativeDocumentMoniker": "Model\\Enrollments.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Enrollments.cs",
+              "RelativeToolTip": "Model\\Enrollments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:17:41.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Model\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\LoginRequest.cs",
+              "RelativeToolTip": "Model\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:28:27.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Model\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\LoginResponse.cs",
+              "RelativeToolTip": "Model\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:28:45.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "Model\\Student.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Student.cs",
+              "RelativeToolTip": "Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:15:47.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Teacher.cs",
+              "RelativeDocumentMoniker": "Model\\Teacher.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Teacher.cs",
+              "RelativeToolTip": "Model\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:17:20.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Users.cs",
+              "RelativeDocumentMoniker": "Model\\Users.cs",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Model\\Users.cs",
+              "RelativeToolTip": "Model\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T04:22:18.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-25T01:17:27.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\Videos\\UNIVERSITY MANAGEMENT SYSTEM\\UniversityManagementSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-25T01:17:01.326Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

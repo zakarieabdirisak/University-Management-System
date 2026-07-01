@@ -1,0 +1,103 @@
+/* ============================================================
+   DESIGN TOKENS — University Management System
+   Aesthetic: "Aurora Glass" — deep navy/indigo SaaS console
+   ============================================================ */
+
+:root {
+  /* ---- Core palette ---- */
+  --void: #05070f;
+  --navy-950: #070b1a;
+  --navy-900: #0b1330;
+  --navy-800: #111b42;
+  --navy-700: #182454;
+  --royal-600: #2b3a8f;
+  --indigo-500: #5b5fef;
+  --indigo-400: #7c80f5;
+  --violet-500: #a855f7;
+  --violet-400: #c084fc;
+  --cyan-400: #22d3ee;
+  --cyan-300: #67e8f9;
+
+  /* ---- Gradients (always 135deg for consistency) ---- */
+  --grad-primary: linear-gradient(135deg, #5b5fef 0%, #a855f7 100%);
+  --grad-primary-hover: linear-gradient(135deg, #6d70f2 0%, #b768f9 100%);
+  --grad-cyan: linear-gradient(135deg, #22d3ee 0%, #5b5fef 100%);
+  --grad-success: linear-gradient(135deg, #34d399 0%, #22d3ee 100%);
+  --grad-warn: linear-gradient(135deg, #fbbf24 0%, #f97316 100%);
+  --grad-danger: linear-gradient(135deg, #f87171 0%, #ec4899 100%);
+  --grad-mesh-1: radial-gradient(circle at 20% 20%, rgba(91,95,239,0.35), transparent 50%);
+  --grad-mesh-2: radial-gradient(circle at 80% 30%, rgba(168,85,247,0.30), transparent 50%);
+  --grad-mesh-3: radial-gradient(circle at 50% 80%, rgba(34,211,238,0.18), transparent 55%);
+
+  /* ---- Glass surfaces ---- */
+  --glass-bg: rgba(17, 27, 66, 0.55);
+  --glass-bg-light: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-strong: rgba(255, 255, 255, 0.14);
+  --glass-blur: blur(20px);
+
+  /* ---- Text ---- */
+  --text-primary: #f3f5fc;
+  --text-secondary: #aab2d6;
+  --text-muted: #6b7299;
+  --text-on-accent: #ffffff;
+
+  /* ---- Status ---- */
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --info: #22d3ee;
+
+  /* ---- Elevation / shadow ---- */
+  --shadow-sm: 0 2px 8px rgba(3, 6, 18, 0.4);
+  --shadow-md: 0 8px 24px rgba(3, 6, 18, 0.5);
+  --shadow-lg: 0 16px 48px rgba(3, 6, 18, 0.6);
+  --shadow-glow-indigo: 0 0 0 1px rgba(91,95,239,0.25), 0 8px 32px rgba(91,95,239,0.25);
+  --shadow-glow-violet: 0 0 0 1px rgba(168,85,247,0.25), 0 8px 32px rgba(168,85,247,0.25);
+
+  /* ---- Radius ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* ---- Type ---- */
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+  /* ---- Motion ---- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 450ms;
+}
+
+/* Light mode overrides */
+[data-theme='light'] {
+  --void: #f4f6fb;
+  --navy-950: #ffffff;
+  --navy-900: #f7f8fc;
+  --navy-800: #eef0f9;
+  --navy-700: #e3e6f5;
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-bg-light: rgba(17, 27, 66, 0.03);
+  --glass-border: rgba(17, 27, 66, 0.08);
+  --glass-border-strong: rgba(17, 27, 66, 0.14);
+  --text-primary: #0b1330;
+  --text-secondary: #475080;
+  --text-muted: #8890b5;
+  --shadow-sm: 0 2px 8px rgba(17, 27, 66, 0.06);
+  --shadow-md: 0 8px 24px rgba(17, 27, 66, 0.08);
+  --shadow-lg: 0 16px 48px rgba(17, 27, 66, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
